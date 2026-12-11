@@ -2,6 +2,7 @@ name: update-prices
 on:
   schedule:
     - cron: "15 10 * * 1-5"   # 17:15 น. เวลาไทย วันจันทร์-ศุกร์ (ตลาดปิด 16:30 น.)
+    - cron: "20 3 * * 1-5"   # 10:20 Thai time, after market open
   workflow_dispatch:
 permissions:
   contents: write
