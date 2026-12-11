@@ -1,0 +1,23 @@
+name: update-prices
+on:
+  schedule:
+    - cron: "15 10 * * 1-5"   # 17:15 น. เวลาไทย วันจันทร์-ศุกร์ (ตลาดปิด 16:30 น.)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance
+      - run: python fetch_prices.py
+      - run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          git add prices.csv
+          git diff --cached --quiet || git commit -m "update prices"
+          git push
