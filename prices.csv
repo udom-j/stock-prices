@@ -1,2 +1,6 @@
-symbol,price,prev_close,change,pct,currency,price_date,fetched_at
-TKN.BK,5.5,5.6,-0.1,-1.79,THB,2026-12-11,2026-12-11 19:52
+symbol,open,price,prev_close,change,pct,currency,price_date,fetched_at
+KGI.BK,4.9,4.88,4.92,-0.04,-0.81,THB,2026-12-11,2026-12-11 19:57
+NVDA01.BK,12.65,12.4,12.85,-0.45,-3.5,THB,2026-12-11,2026-12-11 19:57
+TACC.BK,5.8,5.86,5.86,0.0,0.0,THB,2026-12-11,2026-12-11 19:57
+TKN.BK,5.6,5.5,5.6,-0.1,-1.79,THB,2026-12-11,2026-12-11 19:57
+TURBO.BK,1.48,1.49,1.48,0.01,0.68,THB,2026-12-11,2026-12-11 19:57
